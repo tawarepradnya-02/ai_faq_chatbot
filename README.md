@@ -1,3 +1,4 @@
+
 # 🤖 AI FAQ Chatbot
 
 An interactive AI-powered FAQ Chatbot developed using Python and Streamlit.
@@ -70,3 +71,4 @@ To develop an interactive chatbot that helps users find answers to frequently as
 ## 👩‍💻 Developer
 
 Developed as part of the **CodeAlpha Internship Program**
+
